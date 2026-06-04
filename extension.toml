@@ -1,0 +1,7 @@
+id = "cmyk"
+name = "CMYK"
+version = "0.1.0"
+schema_version = 1
+authors = ["xxKeefer <xxkeefer@pm.me>"]
+description = "High-contrast CMYK syntax theme on near-black. Magenta = structure, Cyan = callables, Yellow = literals."
+repository = "https://github.com/xxKeefer/zed-cmyk"
